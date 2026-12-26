@@ -233,6 +233,8 @@ button, input { font-family: inherit; }
   border-radius: 20px;
   padding: 22px;
   box-shadow: var(--shadow);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .profile-top {
@@ -280,6 +282,8 @@ button, input { font-family: inherit; }
 }
 .email-box code {
   font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  min-width: 0;
+  flex: 1 1 auto;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -433,6 +437,9 @@ button, input { font-family: inherit; }
   border: 1px solid var(--border);
   border-top: 4px solid var(--primary-2);
   box-shadow: var(--shadow-sm);
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
   transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
 }
 .tool-card:hover {
@@ -467,6 +474,9 @@ button, input { font-family: inherit; }
 }
 .tool-card p { margin: 0; font-size: 0.83rem; color: var(--muted); flex: 1; }
 .tool-url {
+  display: block;
+  min-width: 0;
+  max-width: 100%;
   font-size: 0.74rem;
   font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
   color: var(--primary-2);
@@ -562,6 +572,15 @@ button, input { font-family: inherit; }
   background: var(--surface);
   border: 1px dashed var(--border);
   border-radius: var(--radius);
+}
+
+.hero-grid > *,
+.tools-grid > *,
+.stats-grid > *,
+.card-grid-3 > *,
+.card-grid-2 > * {
+  min-width: 0;
+  max-width: 100%;
 }
 
 /* Responsive */
